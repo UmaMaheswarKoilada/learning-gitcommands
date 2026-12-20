@@ -5,8 +5,10 @@ public class Main {
         System.out.println("Learning Git Commands");
         System.out.println("I am learning how to use Git for version control.");
         int number = 5;
-        if(number>2){
+        if(number>10){
             System.out.println("Number is greater than 2");
+        }else{
+            System.out.println("Adding another line for testing");
         }
     }
 }
