@@ -6,5 +6,6 @@ public class Main {
         System.out.println("I am learning how to use Git for version control.");
         System.out.println("I am Learning Multithreading in java");
         System.out.println("I am learning Java 8 features");
+        System.out.println("I am learning Spring Boot and Spring AI");
     }
 }
